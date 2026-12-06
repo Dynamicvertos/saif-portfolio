@@ -89,7 +89,7 @@ export default function AboutPage() {
           <AnimatedSection>
             <span className="chip mb-4">👋 About Me</span>
             <h1 className="section-title mt-4">
-              Building the Future  of Devvvvoopsssss with{' '}
+              Building the Future  of AII with{' '}
               <span className="gradient-text">Code & Cloud</span>
             </h1>
           </AnimatedSection>
